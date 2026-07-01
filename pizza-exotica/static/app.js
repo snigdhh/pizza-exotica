@@ -19,7 +19,7 @@ const state = {
 
 // ─── Menu Data ────────────────────────────────────────
 const MENU = {
-  crusts: [
+  crust: [
     { name: 'Thin Crust',    price: 129 },
     { name: 'Fresh Pan',     price: 149 },
     { name: 'Neapolitan',    price: 179 }
